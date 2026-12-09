@@ -1,0 +1,8 @@
+POST 1 - Your WMS report is not a dashboard
+Publish: Wed Dec 16 | CTA: subscribe to the newsletter, link in bio
+
+CAPTION
+Most WMS reports are data dumps, not dashboards. Five steps turn the weekly export into 3 KPIs your team actually looks at: export as CSV, clean once, pivot, pick 3 KPIs, chart with a target line. Works in Excel or Google Sheets. Full walkthrough in the newsletter, link in bio.
+
+HASHTAGS
+#warehouse #logistics #supplychain #WMS #dashboard #excel #googlesheets #kpi
