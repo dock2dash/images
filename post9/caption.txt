@@ -1,0 +1,3 @@
+Detention is easier to argue, and to prevent, when you have the timestamps. Log check-in and check-out for every truck, let the sheet count the hours past free time, then see which carriers and appointment times run long. Example numbers only; your carrier agreement sets the real free time and billing rules.
+
+#logistics #supplychain #warehouse #detention #trucking #dockoperations #googlesheets #excel
