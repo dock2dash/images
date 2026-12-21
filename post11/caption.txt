@@ -1,0 +1,3 @@
+A supplier quote says 14 days. Your receipts say something else. Log the PO date and receipt date for every order, then compare the average lead time with the 90th percentile. The gap, times your daily demand, is a first estimate of the extra buffer. Use at least 20 orders per supplier and review it every quarter. Example numbers only. Save this for your next supplier review.
+
+#inventory #supplychain #safetystock #leadtime #procurement #logistics #googlesheets #excel
